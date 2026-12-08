@@ -1,0 +1,17 @@
+# Секреты и окружение
+.env
+.venv/
+venv/
+
+# Python и Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Результаты будущих этапов
+data/processed/
+
+# Системные файлы
+.DS_Store
+my_proj/

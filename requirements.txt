@@ -1,0 +1,26 @@
+# Jupyter и выполнение Notebook
+jupyterlab==4.4.9
+ipykernel==6.29.5
+nbconvert==7.16.6
+
+# Обработка данных и файлы
+numpy==2.2.5
+pandas==2.3.2
+openpyxl==3.1.5
+
+# API и web-сбор данных
+requests==2.32.3
+beautifulsoup4==4.15.0
+lxml==6.0.1
+
+# Визуализация
+matplotlib==3.10.3
+seaborn==0.13.2
+plotly==6.3.0
+
+# Flask и локальные настройки
+Flask==3.1.2
+python-dotenv==1.1.0
+
+# Автоматические проверки
+pytest==8.4.2
