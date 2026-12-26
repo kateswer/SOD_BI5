@@ -1,0 +1,6 @@
+step,rows_before,rows_after,rows_removed,decision
+01_convert_types,229,229,0,date -> datetime; nominal -> Int64; value -> numeric.
+02_remove_exact_duplicates,229,229,0,Удалены только полные дубликаты. Повторы даты с разными значениями не удаляются автоматически.
+03_validate_values,229,229,0,"Проверены пропуски, положительность курса и номинала, значение номинала и уникальность дат."
+04_add_features,229,229,0,Добавлены year_month и change_from_previous. Изменение рассчитывается относительно предыдущего доступного наблюдения.
+05_validate_final,229,229,0,Все итоговые проверки пройдены.

@@ -1,0 +1,5 @@
+services:
+  cleaning:
+    build: .
+    volumes:
+      - ./data:/app/data

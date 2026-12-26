@@ -1,0 +1,21 @@
+{
+    "input_rows": 229,
+    "output_rows": 229,
+    "exact_duplicates_removed": 0,
+    "missing_values_after_cleaning": {
+        "date": 0,
+        "nominal": 0,
+        "value": 0
+    },
+    "date_unique": true,
+    "nominal_values": [
+        1
+    ],
+    "date_min": "2026-01-13",
+    "date_max": "2026-12-05",
+    "value_min": 25.6535,
+    "value_max": 28.3496,
+    "value_mean": 27.1557,
+    "value_median": 27.0893,
+    "checks_passed": true
+}
